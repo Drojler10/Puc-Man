@@ -1,16 +1,34 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Unky : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] float SpeedX;
+    [SerializeField] Transform PucManTransform;
+    [SerializeField] Transform BlunkyTransform;
+
+    Rigidbody2D UnkyRB;
+
+
+
     void Start()
     {
-        
+        UnkyRB = GetComponent<Rigidbody2D>();
+        //PucManTransform = FindAnyObjectByType<PucMan>().transform;
+        BlunkyTransform = FindAnyObjectByType<Blunky>().transform;
+
+
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+
+
+        Vector3 ghostPosition = UnkyRB.transform.position;
+        Vector2 direction = BlunkyTransform.position - ghostPosition;
+        transform.right = direction;
+
+
+        UnkyRB.linearVelocity = (SpeedX * direction).normalized;
     }
 }
