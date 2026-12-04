@@ -500,7 +500,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Chlamydia
   SpeedX: 1
   PucManTransform: {fileID: 1450217795}
+  PucManCheckTransform: {fileID: 1456607563}
+  CheckArea: 5
+  PucManLayer:
+    serializedVersion: 2
+    m_Bits: 64
   GoAway: 0
+  GoAwayTime: 3
 --- !u!58 &891070745
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -575,6 +581,10 @@ PrefabInstance:
     - target: {fileID: 1857496063561891743, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
       propertyPath: m_Name
       value: Puc-man
+      objectReference: {fileID: 0}
+    - target: {fileID: 1857496063561891743, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
       propertyPath: m_LocalPosition.x

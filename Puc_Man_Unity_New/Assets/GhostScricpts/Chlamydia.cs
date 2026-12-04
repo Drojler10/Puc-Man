@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Chlamydia : MonoBehaviour
@@ -5,9 +6,19 @@ public class Chlamydia : MonoBehaviour
     [SerializeField] float SpeedX;
     [SerializeField] Transform PucManTransform;
     
-    [SerializeField] public bool GoAway;
+    
 
     Rigidbody2D ChlamydiaRB;
+
+    [Header("GoFromPlayer")]
+    [SerializeField] Transform PucManCheckTransform;
+    [SerializeField] float CheckArea;
+    [SerializeField] LayerMask PucManLayer;
+    [SerializeField] bool GoAway;
+    float GoAwayTimer;
+    [SerializeField] float GoAwayTime;
+
+   
 
 
 
@@ -24,7 +35,7 @@ public class Chlamydia : MonoBehaviour
     {
         Vector3 ghostPosition = ChlamydiaRB.transform.position;
 
-        if (GoAway == true)
+        if (GoAwayTimer >= 0)
         {
             Vector2 direction = PucManTransform.position - ghostPosition;
             transform.right = direction;
@@ -37,9 +48,14 @@ public class Chlamydia : MonoBehaviour
             ChlamydiaRB.linearVelocity = (SpeedX * direction).normalized;
         }
 
+        GoAway = Physics2D.OverlapCircle(PucManCheckTransform.position, CheckArea, PucManLayer);
 
+        if(GoAway == true)
+        {
+            GoAwayTimer = GoAwayTime;
+           
+        }
 
-
-
+        GoAwayTimer -= Time.deltaTime;
     }
 }
