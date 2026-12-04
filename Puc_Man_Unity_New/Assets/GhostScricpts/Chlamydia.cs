@@ -2,15 +2,44 @@ using UnityEngine;
 
 public class Chlamydia : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] float SpeedX;
+    [SerializeField] Transform PucManTransform;
+    
+    [SerializeField] public bool GoAway;
+
+    Rigidbody2D ChlamydiaRB;
+
+
+
     void Start()
     {
+        ChlamydiaRB = GetComponent<Rigidbody2D>();
+        PucManTransform = FindAnyObjectByType<Pucmanmovescript>().transform;
         
+
+
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+        Vector3 ghostPosition = ChlamydiaRB.transform.position;
+
+        if (GoAway == true)
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
+            ChlamydiaRB.linearVelocity = (SpeedX * -direction).normalized;
+        }
+        else
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
+            ChlamydiaRB.linearVelocity = (SpeedX * direction).normalized;
+        }
+
+
+
+
+
     }
 }

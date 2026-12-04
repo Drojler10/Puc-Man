@@ -2,15 +2,32 @@ using UnityEngine;
 
 public class Punky : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] float SpeedX;
+    [SerializeField] Transform PucManTransform;
+
+
+    Rigidbody2D PunkyRB;
+
+
+
     void Start()
     {
-        
+        PunkyRB = GetComponent<Rigidbody2D>();
+        PucManTransform = FindAnyObjectByType<Pucmanmovescript>().transform;
+
+
+
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+
+
+        Vector3 ghostPosition = PunkyRB.transform.position;
+        Vector2 direction = PucManTransform.position - ghostPosition;
+        transform.right = direction;
+
+
+        PunkyRB.linearVelocity = (SpeedX * direction).normalized;
     }
 }

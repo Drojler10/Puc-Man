@@ -6,6 +6,7 @@ public class Unky : MonoBehaviour
     [SerializeField] float SpeedX;
     [SerializeField] Transform PucManTransform;
     [SerializeField] Transform BlunkyTransform;
+    [SerializeField] public bool FindANewWay;
 
     Rigidbody2D UnkyRB;
 
@@ -14,7 +15,7 @@ public class Unky : MonoBehaviour
     void Start()
     {
         UnkyRB = GetComponent<Rigidbody2D>();
-        //PucManTransform = FindAnyObjectByType<PucMan>().transform;
+        PucManTransform = FindAnyObjectByType<Pucmanmovescript>().transform;
         BlunkyTransform = FindAnyObjectByType<Blunky>().transform;
 
 
@@ -22,13 +23,24 @@ public class Unky : MonoBehaviour
 
     private void Update()
     {
-
-
         Vector3 ghostPosition = UnkyRB.transform.position;
-        Vector2 direction = BlunkyTransform.position - ghostPosition;
-        transform.right = direction;
+
+        if(FindANewWay == true)
+        {
+            Vector2 direction = BlunkyTransform.position - ghostPosition;
+            transform.right = direction;
+            UnkyRB.linearVelocity = (SpeedX * -direction).normalized;
+        }
+        else
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
+            UnkyRB.linearVelocity = (SpeedX * direction).normalized;
+        }
+        
+      
 
 
-        UnkyRB.linearVelocity = (SpeedX * direction).normalized;
+        
     }
 }
