@@ -11,4 +11,17 @@ public class Pucmanpowerpellet : MonoBehaviour
 
 
         }
-}   }
+        if (collision.gameObject.CompareTag("ghost"))
+        {
+            if (issupersaiyan == false)
+            {
+                Destroy(gameObject);
+
+
+            }
+
+
+
+
+        }
+    }   }

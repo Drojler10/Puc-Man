@@ -106,9 +106,9 @@ GameObject:
   - component: {fileID: 6221567224796149766}
   - component: {fileID: 9058955000995656726}
   - component: {fileID: 6607339971246149642}
-  - component: {fileID: 1820371914448978749}
   - component: {fileID: 2374892234491995745}
   - component: {fileID: 8005493569003431035}
+  - component: {fileID: 5280507167425816952}
   m_Layer: 6
   m_Name: Puc-man
   m_TagString: Player
@@ -356,19 +356,6 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!114 &1820371914448978749
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1857496063561891743}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe0288b4b7f04b5418955990561df473, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Health
-  IsPucMan: 1
 --- !u!58 &2374892234491995745
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -405,7 +392,6 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
---- !u!1 &2026656239307960720
 --- !u!114 &8005493569003431035
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -436,7 +422,20 @@ MonoBehaviour:
   PunkyLayer:
     serializedVersion: 2
     m_Bits: 512
---- !u!1 &4503925030165435041
+--- !u!114 &5280507167425816952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1857496063561891743}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32d80fedd0126047a249de2bbeb9c95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pucmanpowerpellet
+  issupersaiyan: 0
+--- !u!1 &2026656239307960720
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -444,24 +443,15 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1218556282191640772}
+  - component: {fileID: 1790665516279917698}
   - component: {fileID: 2301200055265191966}
   m_Layer: 0
-  m_Name: Triangle
+  m_Name: 
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1218556282191640772
-  - component: {fileID: 1790665516279917698}
-  m_Layer: 6
-  m_Name: PunkyCheck
-  m_TagString: Untagged
-  m_Icon: {fileID: 6519382022992737161, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1790665516279917698
 Transform:
   m_ObjectHideFlags: 0
@@ -537,6 +527,28 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &4503925030165435041
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1218556282191640772}
+  m_Layer: 0
+  m_Name: Triangle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1218556282191640772
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4503925030165435041}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
