@@ -85,8 +85,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 0.520872, b: 0, a: 1}
+  m_Sprite: {fileID: -4175376993140800949, guid: 4a701d009292dd142bdda7f56cbff24a, type: 3}
+  m_Color: {r: 0.9, g: 0.9, b: 0.9, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -173,12 +173,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Chlamydia
   SpeedX: 1
   PucManTransform: {fileID: 0}
-  PucManCheckTransform: {fileID: 7486333924712729152}
-  CheckArea: 5
-  PucManLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  GoAway: 0
   GoAwayTime: 3
 --- !u!1 &9093334296296624799
 GameObject:
