@@ -15,7 +15,7 @@ public class Pucmanmovescript : MonoBehaviour
     {
         movevector = context.ReadValue<Vector2>();
 
-
+        
 
 
     }
@@ -23,6 +23,8 @@ public class Pucmanmovescript : MonoBehaviour
     private void FixedUpdate()
     {
         playerRB.linearVelocity = movevector * movespeed;
+        Vector2 direction = movevector;
+        transform.up = direction;
     }
 
 
