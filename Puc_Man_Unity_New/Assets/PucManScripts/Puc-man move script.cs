@@ -17,17 +17,19 @@ public class Pucmanmovescript : MonoBehaviour
 
         
 
-
     }
 
-    private void FixedUpdate()
+
+  
+    
+         private void FixedUpdate()
     {
         playerRB.linearVelocity = movevector * movespeed;
         Vector2 rotation = movevector;
-        transform.up = rotation;
+        transform.right = rotation;
     }
-
-
-
-
 }
+
+
+
+

@@ -28,15 +28,16 @@ public class Punky : MonoBehaviour
         Vector3 ghostPosition = PunkyRB.transform.position;
         if(FindAnyObjectByType<GhostChecks>().RedirectPunky == true)
         {
-            Vector2 direction = PunkyGoTowardsTransform.position - ghostPosition;
+            Vector2 direction = PucManTransform.position - ghostPosition;
             transform.right = direction;
-            PunkyRB.linearVelocity = (SpeedX * 2 * direction).normalized;
+            PunkyRB.linearVelocity = (SpeedX * -direction).normalized;
         }
         else
         {
-            Vector2 direction = PucManTransform.position - ghostPosition;
+          
+            Vector2 direction = PunkyGoTowardsTransform.position - ghostPosition;
             transform.right = direction;
-            PunkyRB.linearVelocity = (SpeedX * direction).normalized;
+            PunkyRB.linearVelocity = (SpeedX * 2 * direction).normalized;
         }
 
 
