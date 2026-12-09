@@ -43,7 +43,7 @@ public class Unky : MonoBehaviour
 
 
 
-
+        transform.rotation = Quaternion.Euler(0, 0, 0);
 
     }
 }

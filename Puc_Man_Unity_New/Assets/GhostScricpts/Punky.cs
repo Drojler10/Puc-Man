@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class Punky : MonoBehaviour
 {
@@ -37,9 +38,9 @@ public class Punky : MonoBehaviour
             transform.right = direction;
             PunkyRB.linearVelocity = (SpeedX * direction).normalized;
         }
-        
 
 
+        transform.rotation = Quaternion.Euler(0, 0, 0);
        
     }
 }

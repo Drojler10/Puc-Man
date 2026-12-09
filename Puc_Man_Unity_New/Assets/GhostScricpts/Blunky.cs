@@ -29,5 +29,7 @@ public class Blunky : MonoBehaviour
 
 
         BlunkyRB.linearVelocity = (SpeedX * direction).normalized;
+
+        transform.rotation = Quaternion.Euler(0, 0, 0);
     }
 }

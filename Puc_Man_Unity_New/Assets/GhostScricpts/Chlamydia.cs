@@ -54,5 +54,6 @@ public class Chlamydia : MonoBehaviour
         }
 
         GoAwayTimer -= Time.deltaTime;
+        transform.rotation = Quaternion.Euler(0, 0, 0);
     }
 }
