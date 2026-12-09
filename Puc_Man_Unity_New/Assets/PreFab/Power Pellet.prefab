@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3451079449204976806}
   - component: {fileID: 1741010269694240403}
   - component: {fileID: 4112839782661034021}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Power Pellet
   m_TagString: powerpellet
   m_Icon: {fileID: 0}
@@ -170,3 +170,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e432c9e1968c0640a4d77b15b16437c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PowerPellet
+  issupersaiyan: 0
