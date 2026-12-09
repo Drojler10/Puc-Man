@@ -27,6 +27,8 @@ public class Pucmanmovescript : MonoBehaviour
         playerRB.linearVelocity = movevector * movespeed;
         Vector2 rotation = movevector;
         transform.right = rotation;
+
+
     }
 }
 
