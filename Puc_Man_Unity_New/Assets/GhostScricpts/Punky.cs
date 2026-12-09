@@ -29,7 +29,7 @@ public class Punky : MonoBehaviour
         {
             Vector2 direction = PunkyGoTowardsTransform.position - ghostPosition;
             transform.right = direction;
-            PunkyRB.linearVelocity = (SpeedX * direction).normalized;
+            PunkyRB.linearVelocity = (SpeedX * 2 * direction).normalized;
         }
         else
         {
