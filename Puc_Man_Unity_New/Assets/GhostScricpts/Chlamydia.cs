@@ -11,10 +11,7 @@ public class Chlamydia : MonoBehaviour
     Rigidbody2D ChlamydiaRB;
 
     [Header("GoFromPlayer")]
-    [SerializeField] Transform PucManCheckTransform;
-    [SerializeField] float CheckArea;
-    [SerializeField] LayerMask PucManLayer;
-    [SerializeField] bool GoAway;
+   
     float GoAwayTimer;
     [SerializeField] float GoAwayTime;
 
@@ -39,7 +36,7 @@ public class Chlamydia : MonoBehaviour
         {
             Vector2 direction = PucManTransform.position - ghostPosition;
             transform.right = direction;
-            ChlamydiaRB.linearVelocity = (SpeedX * -direction).normalized;
+            ChlamydiaRB.linearVelocity = (SpeedX * 2 * -direction).normalized;
         }
         else
         {
@@ -48,9 +45,9 @@ public class Chlamydia : MonoBehaviour
             ChlamydiaRB.linearVelocity = (SpeedX * direction).normalized;
         }
 
-        GoAway = Physics2D.OverlapCircle(PucManCheckTransform.position, CheckArea, PucManLayer);
+      
 
-        if(GoAway == true)
+        if(FindAnyObjectByType<GhostChecks>().GoAwayChlamydia == true)
         {
             GoAwayTimer = GoAwayTime;
            

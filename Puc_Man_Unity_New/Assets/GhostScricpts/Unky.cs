@@ -25,22 +25,25 @@ public class Unky : MonoBehaviour
     {
         Vector3 ghostPosition = UnkyRB.transform.position;
 
-        if(FindANewWay == true)
-        {
-            Vector2 direction = BlunkyTransform.position - ghostPosition;
-            transform.right = direction;
-            UnkyRB.linearVelocity = (SpeedX * -direction).normalized;
-        }
-        else
+       
+        if(FindAnyObjectByType<GhostChecks>().FindANewWayUnky == true)
         {
             Vector2 direction = PucManTransform.position - ghostPosition;
             transform.right = direction;
             UnkyRB.linearVelocity = (SpeedX * direction).normalized;
+            
+           
         }
-        
-      
+        else
+        {
+            Vector2 direction = BlunkyTransform.position - ghostPosition;
+            transform.right = direction;
+            UnkyRB.linearVelocity = (SpeedX * direction).normalized;
+        }
 
 
-        
+
+
+
     }
 }

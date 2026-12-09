@@ -119,6 +119,37 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &50598508
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 50598509}
+  m_Layer: 6
+  m_Name: UnkyCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: -5397416234189338067, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &50598509
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 50598508}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1450217795}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &116708895
 GameObject:
   m_ObjectHideFlags: 0
@@ -132,7 +163,7 @@ GameObject:
   - component: {fileID: 116708900}
   - component: {fileID: 116708899}
   - component: {fileID: 116708898}
-  m_Layer: 3
+  m_Layer: 8
   m_Name: Unky
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -293,6 +324,37 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!1 &407193320
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 407193321}
+  m_Layer: 6
+  m_Name: PunkyCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 6519382022992737161, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &407193321
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 407193320}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1450217795}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &701422451
 GameObject:
   m_ObjectHideFlags: 0
@@ -385,6 +447,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &757042275
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 757042276}
+  m_Layer: 6
+  m_Name: PunkyFollower
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &757042276
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 757042275}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1450217795}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &882129348 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5909575600036509406, guid: a8152e404d766d946878f05e9ea37de0, type: 3}
@@ -448,14 +541,89 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 757042276}
+    - targetCorrespondingSourceObject: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 407193321}
+    - targetCorrespondingSourceObject: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1291781358}
+    - targetCorrespondingSourceObject: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 50598509}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1857496063561891743, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1907351110}
   m_SourcePrefab: {fileID: 100100000, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+--- !u!1 &1291781357
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1291781358}
+  m_Layer: 6
+  m_Name: ChlamydiaCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 2488908585195742037, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1291781358
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291781357}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1450217795}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1450217795 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
   m_PrefabInstance: {fileID: 1038160814}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1907351103 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1857496063561891743, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+  m_PrefabInstance: {fileID: 1038160814}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1907351110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1907351103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f9b92cfa5ff036428c2a4172a0bff7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostChecks
+  GoAwayChlamydia: 0
+  CheckAreaChlamydia: 5
+  ChlamydiaCheckTransform: {fileID: 1291781358}
+  ChlamydiaLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  FindANewWayUnky: 0
+  CheckAreaUnky: 8
+  UnkyCheckTransform: {fileID: 50598509}
+  UnkyLayer:
+    serializedVersion: 2
+    m_Bits: 256
 --- !u!1 &1994305870
 GameObject:
   m_ObjectHideFlags: 0
@@ -564,7 +732,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Punky
   SpeedX: 1
-  PucManTransform: {fileID: 1450217795}
+  PucManTransform: {fileID: 757042276}
 --- !u!58 &1994305874
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -705,6 +873,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chlamydia
       objectReference: {fileID: 0}
+    - target: {fileID: 8282078467371034255, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 9126084711939080420, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2
@@ -746,7 +918,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 9093334296296624799, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
