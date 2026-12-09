@@ -129,9 +129,8 @@ Transform:
   m_LocalScale: {x: 1.1462592, y: 1.1462592, z: 1.1462592}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1218556282191640772}
   - {fileID: 5885916844335800349}
-  - {fileID: 1790665516279917698}
+  - {fileID: 3593396449769017138}
   - {fileID: 7425843734518433303}
   - {fileID: 1948855490445491318}
   m_Father: {fileID: 0}
@@ -418,10 +417,11 @@ MonoBehaviour:
     m_Bits: 256
   RedirectPunky: 0
   CheckAreaPunky: 8
-  PunkyCheckTransform: {fileID: 1790665516279917698}
+  PunkyCheckTransform: {fileID: 3593396449769017138}
   PunkyLayer:
     serializedVersion: 2
     m_Bits: 512
+--- !u!1 &7644617778666665887
 --- !u!114 &5280507167425816952
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -443,6 +443,15 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+  - component: {fileID: 3593396449769017138}
+  m_Layer: 6
+  m_Name: PunkyCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 6519382022992737161, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3593396449769017138
   - component: {fileID: 1790665516279917698}
   - component: {fileID: 2301200055265191966}
   m_Layer: 0
@@ -458,6 +467,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7644617778666665887}
   m_GameObject: {fileID: 2026656239307960720}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.9999596, w: 0.008988838}
