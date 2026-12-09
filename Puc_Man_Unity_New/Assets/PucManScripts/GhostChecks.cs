@@ -23,6 +23,7 @@ public class GhostChecks : MonoBehaviour
     private void Update()
     {
         GoAwayChlamydia = Physics2D.OverlapCircle(ChlamydiaCheckTransform.position, CheckAreaChlamydia, ChlamydiaLayer);
+        FindANewWayUnky = Physics2D.OverlapCircle(UnkyCheckTransform.position, CheckAreaUnky, UnkyLayer);
         RedirectPunky = Physics2D.OverlapCircle(PunkyCheckTransform.position, CheckAreaPunky, PunkyLayer);
     }
 }
