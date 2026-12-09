@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -14,7 +15,7 @@ public class Pucmanmovescript : MonoBehaviour
     public void Onmove(InputAction.CallbackContext context)
     {
         movevector = context.ReadValue<Vector2>();
-
+        
         
 
     }
@@ -22,7 +23,7 @@ public class Pucmanmovescript : MonoBehaviour
 
   
     
-         private void FixedUpdate()
+    private void FixedUpdate()
     {
         playerRB.linearVelocity = movevector * movespeed;
         Vector2 rotation = movevector;
