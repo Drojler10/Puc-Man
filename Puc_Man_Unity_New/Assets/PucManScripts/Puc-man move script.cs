@@ -23,8 +23,8 @@ public class Pucmanmovescript : MonoBehaviour
     private void FixedUpdate()
     {
         playerRB.linearVelocity = movevector * movespeed;
-        Vector2 direction = movevector;
-        transform.up = direction;
+        Vector2 rotation = movevector;
+        transform.up = rotation;
     }
 
 
