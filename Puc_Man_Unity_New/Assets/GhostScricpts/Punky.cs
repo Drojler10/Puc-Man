@@ -4,6 +4,7 @@ public class Punky : MonoBehaviour
 {
     [SerializeField] float SpeedX;
     [SerializeField] Transform PucManTransform;
+    [SerializeField] Transform PunkyGoTowardsTransform;
 
 
     Rigidbody2D PunkyRB;
@@ -24,10 +25,21 @@ public class Punky : MonoBehaviour
 
 
         Vector3 ghostPosition = PunkyRB.transform.position;
-        Vector2 direction = PucManTransform.position - ghostPosition;
-        transform.right = direction;
+        if(FindAnyObjectByType<GhostChecks>().RedirectPunky == true)
+        {
+            Vector2 direction = PunkyGoTowardsTransform.position - ghostPosition;
+            transform.right = direction;
+            PunkyRB.linearVelocity = (SpeedX * direction).normalized;
+        }
+        else
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
+            PunkyRB.linearVelocity = (SpeedX * direction).normalized;
+        }
+        
 
 
-        PunkyRB.linearVelocity = (SpeedX * direction).normalized;
+       
     }
 }
