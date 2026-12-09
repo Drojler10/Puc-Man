@@ -62,6 +62,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 4758736623913486963}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1707027528657073917
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8430216228203129219}
+  m_Layer: 6
+  m_Name: PunkyCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 6519382022992737161, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8430216228203129219
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1707027528657073917}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4758736623913486963}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1749887249302040551
 GameObject:
   m_ObjectHideFlags: 0
@@ -130,9 +161,11 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5885916844335800349}
+  - {fileID: 8430216228203129219}
   - {fileID: 3593396449769017138}
   - {fileID: 7425843734518433303}
   - {fileID: 1948855490445491318}
+  - {fileID: 1218556282191640772}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &58609610245900451
@@ -417,11 +450,10 @@ MonoBehaviour:
     m_Bits: 256
   RedirectPunky: 0
   CheckAreaPunky: 8
-  PunkyCheckTransform: {fileID: 3593396449769017138}
+  PunkyCheckTransform: {fileID: 8430216228203129219}
   PunkyLayer:
     serializedVersion: 2
     m_Bits: 512
---- !u!1 &7644617778666665887
 --- !u!114 &5280507167425816952
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -444,6 +476,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3593396449769017138}
+  - component: {fileID: 2301200055265191966}
   m_Layer: 6
   m_Name: PunkyCheck
   m_TagString: Untagged
@@ -452,31 +485,20 @@ GameObject:
   m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &3593396449769017138
-  - component: {fileID: 1790665516279917698}
-  - component: {fileID: 2301200055265191966}
-  m_Layer: 0
-  m_Name: 
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &1790665516279917698
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7644617778666665887}
   m_GameObject: {fileID: 2026656239307960720}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0.9999596, w: 0.008988838}
-  m_LocalPosition: {x: -0.04, y: 0.14, z: 0}
-  m_LocalScale: {x: 0.872403, y: 0.872403, z: 0.872403}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4758736623913486963}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -178.97}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2301200055265191966
 SpriteRenderer:
   serializedVersion: 3
