@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - ghost
+  - Undefined
+  - powerpellet
   layers:
   - Default
   - TransparentFX
@@ -17,7 +19,7 @@ TagManager:
   - Unky
   - Punky
   - Blunky
-  - 
+  - powerpellet
   - 
   - 
   - 
