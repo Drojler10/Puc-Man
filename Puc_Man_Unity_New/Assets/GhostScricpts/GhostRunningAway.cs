@@ -1,16 +1,24 @@
 using UnityEngine;
 
+
 public class GhostRunningAway : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] Animator ShiverMeTimber;
 
-    // Update is called once per frame
-    void Update()
+    public bool RunAwayNow;
+
+
+    private void Update()
     {
-        
+        if(FindAnyObjectByType<Pucmanpowerpellet>().issupersaiyan == true)
+        {
+            RunAwayNow = true;
+            ShiverMeTimber.SetTrigger("Scarred");
+        }
+        else
+        {
+            RunAwayNow = false;
+            ShiverMeTimber.SetTrigger("HuntAgain");
+        }
     }
 }

@@ -287,7 +287,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8005493569003431035, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
       propertyPath: CheckAreaPunky
-      value: 3
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8430216228203129219, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -321,6 +325,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1058348184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1058348178}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a49246a960f8fbf4da921b0f299711ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostRunningAway
+  ShiverMeTimber: {fileID: 1058348179}
+  RunAwayNow: 0
 --- !u!4 &1450217795 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
@@ -543,6 +561,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2493063257485979109, guid: a8152e404d766d946878f05e9ea37de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1058348184}
     - targetCorrespondingSourceObject: {fileID: 2493063257485979109, guid: a8152e404d766d946878f05e9ea37de0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1058348179}
