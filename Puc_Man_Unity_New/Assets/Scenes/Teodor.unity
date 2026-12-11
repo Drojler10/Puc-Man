@@ -450,7 +450,7 @@ PrefabInstance:
     - target: {fileID: 7257159304903963420, guid: 1a054e399770dbd4d95dd446e4018e44, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 6654c04aba34fe144892a0e1b909fa33, type: 2}
+      objectReference: {fileID: 9100000, guid: 7737ca9ef7540ca43b02cf2d8070021e, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -467,7 +467,7 @@ PrefabInstance:
     - target: {fileID: 2276546871506394245, guid: a8152e404d766d946878f05e9ea37de0, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 6654c04aba34fe144892a0e1b909fa33, type: 2}
+      objectReference: {fileID: 9100000, guid: 7737ca9ef7540ca43b02cf2d8070021e, type: 2}
     - target: {fileID: 2493063257485979109, guid: a8152e404d766d946878f05e9ea37de0, type: 3}
       propertyPath: m_Name
       value: Blunky
@@ -536,7 +536,7 @@ PrefabInstance:
     - target: {fileID: 2162336319353423556, guid: 97b6320dee55bf24abeb8c931d9cb3fd, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 6654c04aba34fe144892a0e1b909fa33, type: 2}
+      objectReference: {fileID: 9100000, guid: 7737ca9ef7540ca43b02cf2d8070021e, type: 2}
     - target: {fileID: 3824374973837826139, guid: 97b6320dee55bf24abeb8c931d9cb3fd, type: 3}
       propertyPath: PucManTransform
       value: 
@@ -601,7 +601,7 @@ PrefabInstance:
     - target: {fileID: 497257478811853476, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 6654c04aba34fe144892a0e1b909fa33, type: 2}
+      objectReference: {fileID: 9100000, guid: 7737ca9ef7540ca43b02cf2d8070021e, type: 2}
     - target: {fileID: 2290740193125599623, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
       propertyPath: PucManTransform
       value: 
