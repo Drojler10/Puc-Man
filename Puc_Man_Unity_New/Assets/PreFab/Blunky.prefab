@@ -13,6 +13,8 @@ GameObject:
   - component: {fileID: 6402299814189489921}
   - component: {fileID: 5922570014932738778}
   - component: {fileID: 4463412132255486279}
+  - component: {fileID: 8783315178691297427}
+  - component: {fileID: 2276546871506394245}
   m_Layer: 10
   m_Name: Blunky
   m_TagString: ghost
@@ -172,3 +174,39 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Blunky
   SpeedX: 1
   PucManTransform: {fileID: 0}
+--- !u!114 &8783315178691297427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2493063257485979109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a49246a960f8fbf4da921b0f299711ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostRunningAway
+  ShiverMeTimber: {fileID: 2276546871506394245}
+  RunAwayNow: 0
+--- !u!95 &2276546871506394245
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2493063257485979109}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 442f28018d2ee184a8ea3a20f09be4b4, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

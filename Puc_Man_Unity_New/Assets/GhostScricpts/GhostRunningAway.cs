@@ -14,11 +14,13 @@ public class GhostRunningAway : MonoBehaviour
         {
             RunAwayNow = true;
             ShiverMeTimber.SetTrigger("Scarred");
+            gameObject.transform.localScale = new Vector3(0.25f, 0.25f, 0.25f);
         }
         else
         {
             RunAwayNow = false;
             ShiverMeTimber.SetTrigger("HuntAgain");
+            gameObject.transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
         }
     }
 }

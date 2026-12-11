@@ -24,11 +24,21 @@ public class Blunky : MonoBehaviour
 
 
         Vector3 ghostPosition = BlunkyRB.transform.position;
-        Vector2 direction = PucManTransform.position - ghostPosition;
-        transform.right = direction;
+        if (FindAnyObjectByType<Pucmanpowerpellet>().issupersaiyan == true)
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
+            BlunkyRB.linearVelocity = (SpeedX * 3 * -direction).normalized;
+        }
+        else
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
 
 
-        BlunkyRB.linearVelocity = (SpeedX * direction).normalized;
+            BlunkyRB.linearVelocity = (SpeedX * direction).normalized;
+        }
+       
 
         transform.rotation = Quaternion.Euler(0, 0, 0);
     }

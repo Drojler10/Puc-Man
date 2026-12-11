@@ -26,12 +26,18 @@ public class Punky : MonoBehaviour
 
 
         Vector3 ghostPosition = PunkyRB.transform.position;
-        if(FindAnyObjectByType<GhostChecks>().RedirectPunky == true)
+        if(FindAnyObjectByType<GhostChecks>().RedirectPunky == true && FindAnyObjectByType<Pucmanpowerpellet>().issupersaiyan == false)
         {
             Vector2 direction = PucManTransform.position - ghostPosition;
             transform.right = direction;
             PunkyRB.linearVelocity = (SpeedX * 3 *  -direction).normalized;
             
+        }
+        else if(FindAnyObjectByType<Pucmanpowerpellet>().issupersaiyan == true)
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
+            PunkyRB.linearVelocity = (SpeedX * 3 * -direction).normalized;
         }
         else
         {

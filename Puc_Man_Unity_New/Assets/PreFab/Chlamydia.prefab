@@ -13,6 +13,8 @@ GameObject:
   - component: {fileID: 7163583979800281733}
   - component: {fileID: 8025792889002865487}
   - component: {fileID: 2290740193125599623}
+  - component: {fileID: 3835110069405609272}
+  - component: {fileID: 497257478811853476}
   m_Layer: 7
   m_Name: Chlamydia
   m_TagString: ghost
@@ -173,3 +175,39 @@ MonoBehaviour:
   SpeedX: 1
   PucManTransform: {fileID: 0}
   GoAwayTime: 3
+--- !u!114 &3835110069405609272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8282078467371034255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a49246a960f8fbf4da921b0f299711ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostRunningAway
+  ShiverMeTimber: {fileID: 497257478811853476}
+  RunAwayNow: 0
+--- !u!95 &497257478811853476
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8282078467371034255}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 442f28018d2ee184a8ea3a20f09be4b4, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

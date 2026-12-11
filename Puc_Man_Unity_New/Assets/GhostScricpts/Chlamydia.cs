@@ -32,11 +32,17 @@ public class Chlamydia : MonoBehaviour
     {
         Vector3 ghostPosition = ChlamydiaRB.transform.position;
 
-        if (GoAwayTimer >= 0)
+        if (GoAwayTimer >= 0 && FindAnyObjectByType<Pucmanpowerpellet>().issupersaiyan == false)
         {
             Vector2 direction = PucManTransform.position - ghostPosition;
             transform.right = direction;
             ChlamydiaRB.linearVelocity = (SpeedX * 2 * -direction).normalized;
+        }
+        else if (FindAnyObjectByType<Pucmanpowerpellet>().issupersaiyan == true)
+        {
+            Vector2 direction = PucManTransform.position - ghostPosition;
+            transform.right = direction;
+            ChlamydiaRB.linearVelocity = (SpeedX * 3 * -direction).normalized;
         }
         else
         {
