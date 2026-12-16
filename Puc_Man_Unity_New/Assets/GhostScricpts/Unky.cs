@@ -28,9 +28,12 @@ public class Unky : MonoBehaviour
        
         if(FindAnyObjectByType<GhostChecks>().FindANewWayUnky == true && FindAnyObjectByType<Pucmanpowerpellet>().issupersaiyan == false)
         {
-            Vector2 direction = PucManTransform.position - ghostPosition;
-            transform.right = direction;
-            UnkyRB.linearVelocity = (SpeedX * direction).normalized;
+            Vector2 direction1 = PucManTransform.position - ghostPosition;
+            Vector2 direction2 = BlunkyTransform.position - ghostPosition;
+            transform.right = direction1;
+            transform.right = direction2;
+            UnkyRB.linearVelocity =  (SpeedX * 2 * -direction2 + SpeedX * 3 *  direction1).normalized;
+
             
            
         }
