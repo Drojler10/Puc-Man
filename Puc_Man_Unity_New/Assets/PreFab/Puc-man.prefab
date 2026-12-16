@@ -165,6 +165,7 @@ Transform:
   - {fileID: 8430216228203129219}
   - {fileID: 7425843734518433303}
   - {fileID: 1948855490445491318}
+  - {fileID: 7679824017636004247}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &58609610245900451
@@ -383,9 +384,21 @@ MonoBehaviour:
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
   - m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 9058955000995656726}
+        m_TargetAssemblyTypeName: Pucmanmovescript, Assembly-CSharp
+        m_MethodName: OnW
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 910ae525-33ee-4fc3-84c9-4e85f33a579a
-    m_ActionName: 'Player/W[/Keyboard/w]'
+    m_ActionName: Player/W
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -469,7 +482,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a32d80fedd0126047a249de2bbeb9c95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pucmanpowerpellet
-  issupersaiyan: 1
+  issupersaiyan: 0
   powerpelletboostduration: 5
 --- !u!95 &8777622113180944307
 Animator:
@@ -493,3 +506,34 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &8874579025457173282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7679824017636004247}
+  m_Layer: 6
+  m_Name: movepoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7679824017636004247
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8874579025457173282}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4758736623913486963}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
