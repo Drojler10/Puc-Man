@@ -233,6 +233,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Puc-man
       objectReference: {fileID: 0}
+    - target: {fileID: 2374892234491995745, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
+      propertyPath: m_Radius
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.134168
@@ -272,18 +276,6 @@ PrefabInstance:
     - target: {fileID: 4758736623913486963, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6607339971246149642, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
-      propertyPath: m_ActionEvents.Array.size
-      value: 20
-      objectReference: {fileID: 0}
-    - target: {fileID: 6607339971246149642, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_ActionId
-      value: 910ae525-33ee-4fc3-84c9-4e85f33a579a
-      objectReference: {fileID: 0}
-    - target: {fileID: 6607339971246149642, guid: 262aec2790b84034f953d10cd8aa7997, type: 3}
-      propertyPath: m_ActionEvents.Array.data[19].m_ActionName
-      value: 'Player/W[/Keyboard/w]'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -447,6 +439,10 @@ PrefabInstance:
       propertyPath: PucManTransform
       value: 
       objectReference: {fileID: 1450217795}
+    - target: {fileID: 7018041824355237411, guid: 1a054e399770dbd4d95dd446e4018e44, type: 3}
+      propertyPath: m_Radius
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -508,6 +504,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5922570014932738778, guid: a8152e404d766d946878f05e9ea37de0, type: 3}
+      propertyPath: m_Radius
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -533,6 +533,10 @@ PrefabInstance:
       propertyPath: PunkyGoTowardsTransform
       value: 
       objectReference: {fileID: 757042276}
+    - target: {fileID: 3950899412461751460, guid: 97b6320dee55bf24abeb8c931d9cb3fd, type: 3}
+      propertyPath: m_Radius
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7349878265379428570, guid: 97b6320dee55bf24abeb8c931d9cb3fd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -590,6 +594,10 @@ PrefabInstance:
       propertyPath: PucManTransform
       value: 
       objectReference: {fileID: 1450217795}
+    - target: {fileID: 8025792889002865487, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
+      propertyPath: m_Radius
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8282078467371034255, guid: 5c1b1f7b0e9d9164dbce480f27dd8efd, type: 3}
       propertyPath: m_Name
       value: Chlamydia
