@@ -7,6 +7,7 @@ public class Pucmanpowerpellet : MonoBehaviour
     [SerializeField] public bool issupersaiyan;
     private Coroutine supersaiyancoriutine;
     [SerializeField] float powerpelletboostduration = 5f;
+   // [SerializeField] Animator powerPelletConsumed;
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("powerpellet"))
@@ -49,7 +50,17 @@ public class Pucmanpowerpellet : MonoBehaviour
     }
 
 
-
+    private void Update()
+    {
+        //if(issupersaiyan == true)
+       // {
+       //     powerPelletConsumed.SetTrigger("SuperSayain");
+       // }
+       // else
+       // {
+       //     powerPelletConsumed.SetTrigger("Normal");
+       // }
+    }
 
 
 }
